@@ -6,9 +6,6 @@ import lombok.*;
 @Data
 @Entity
 @Table(name="produts")
-@AllArgsConstructor
-@NoArgsConstructor
-@RequiredArgsConstructor
 public class Product {
 
     @Id
@@ -25,5 +22,8 @@ public class Product {
         this.category = category;
         this.price = price;
         this.stock = stock;
+    }
+
+    public Product() {
     }
 }
